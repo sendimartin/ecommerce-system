@@ -2,11 +2,8 @@
 session_start();
 include "../config/db.php";
 
-$email = $_POST['email'];
-$password = $_POST['password'];
-
-// Clean input
-$email = $conn->real_escape_string($email);
+$email = isset($_POST['email']) ? $conn->real_escape_string($_POST['email']) : '';
+$password = isset($_POST['password']) ? $_POST['password'] : '';
 
 $sql = "SELECT * FROM users WHERE email='$email'";
 $res = $conn->query($sql);

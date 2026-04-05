@@ -15,11 +15,12 @@
     <div class="container">
         <h2>Upload Product</h2>
         <div class="card mx-auto" style="max-width: 500px;">
-            <form id="addProductForm">
+            <form id="addProductForm" enctype="multipart/form-data">
                 <input type="text" class="form-control mb-2" name="name" placeholder="Product Name" required>
                 <input type="text" class="form-control mb-2" name="description" placeholder="Description" required>
                 <input type="number" class="form-control mb-2" name="price" placeholder="Price" required>
                 <input type="number" class="form-control mb-2" name="stock" placeholder="Stock" required>
+                <input type="file" class="form-control mb-2" name="image" accept="image/*" required>
                 <button class="btn btn-primary mt-2">Upload Product</button>
             </form>
         </div>

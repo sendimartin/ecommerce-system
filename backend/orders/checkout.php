@@ -1,6 +1,11 @@
 <?php
 session_start();
-include "db.php";
+include "../config/db.php";
+
+if (!isset($_SESSION['user_id'])) {
+    echo "Not logged in";
+    exit;
+}
 
 $user_id = $_SESSION['user_id'];
 

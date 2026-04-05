@@ -1,4 +1,4 @@
-document.getElementById("productForm").addEventListener("submit", async (e) => {
+document.getElementById("addProductForm").addEventListener("submit", async (e) => {
     e.preventDefault();
 
     const formData = new FormData(e.target);
